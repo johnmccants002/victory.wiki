@@ -19,9 +19,11 @@ Incorporates `reservedPoints` to track points committed to sponsorships.
   }
 }
 
+
+```
+
 ### Sponsorship Transaction
 Points are moved to reservedPoints upon initiating a sponsorship.
-```
 
 "sponsorships": {
   "sponsorshipId789": {
