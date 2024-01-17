@@ -21,6 +21,8 @@ The sponsorship feature allows users to financially support their friends for ce
   }
 }
 
+```
+
 
 # Product Map for Sponsorship Feature
 
