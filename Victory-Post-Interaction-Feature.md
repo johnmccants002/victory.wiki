@@ -20,3 +20,23 @@ Users can respond to Victory posts through private direct messages (DMs), allowi
     "messageContent": "Great job on your workout today!"
   }
 }
+
+Overview
+The "Respect" button enables users to show appreciation for a post, with no visible count to encourage genuine reactions.
+
+Functionality
+Respect Action: Users can click a "Respect" button on a post.
+No Visible Count: The total number of respects is not displayed.
+
+"posts": {
+  "postId456": {
+    // other post details
+    "respects": {
+      "userId123": true,
+      "userId124": true
+    }
+  }
+}
+
+Example Usage
+A user clicks the "Respect" button on a post, and their UserID is recorded, but no count is displayed.
